@@ -1,0 +1,73 @@
+/* NOTE: ChatGPT was used to design and enhance this interface */
+
+body {
+    margin: 0;
+    background: #0d1117;
+    font-family: Arial, sans-serif;
+    color: #e6edf3;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    background: #161b22;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
+}
+
+input,
+button {
+    width: 95%%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+    background: #21262d;
+    color: white;
+    font-size: 1rem;
+}
+
+button {
+    background: #238636;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2ea043;
+}
+
+#strengthBar {
+    height: 14px;
+    width: 100%;
+    background: #30363d;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+#strengthValue {
+    height: 100%;
+    width: 0%;
+    background: red;
+    border-radius: 10px;
+    transition: width 0.4s ease-in-out, background 0.4s ease-in-out;
+
+}
+
+.history-item {
+    background: #21262d;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}

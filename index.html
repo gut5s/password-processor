@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Security Processor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Password Security Processor</h1>
+
+        <input id="passwordInput" type="text" placeholder="Enter your password...">
+        <button id="analyzeBtn">Analyze</button>
+
+        <div id="strengthBar">
+            <div id="strengthValue"></div>
+        </div>
+
+        <h3>Strength: <span id="strengthLabel">-</span></h3>
+        <h3>Estimated crack time: <span id="crackTime">-</span></h3>
+
+        <h3>Suggestions:</h3>
+        <ul id="suggestions"></ul>
+
+        <h3>AI Pattern Warning:</h3>
+        <p id="patternWarning">-</p>
+
+        <hr>
+
+        <h2>History</h2>
+        <div id="history"></div>
+
+        <hr>
+
+        <input id="generatedPassword" type="text" readonly>
+        <button id="generateBtn">Generate</button>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
